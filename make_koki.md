@@ -30,6 +30,10 @@ If you want to use in pak128, please change container figures and some parameter
 1. Input "make_koki.bat" in terminal.
 2. After choosing the language, input the car_name, copyright, imagefile-name, length, container-loading number(not available), top speed, cost of the car, running cost of the car,weight of the car, intro_year, retire_year,and container-loading length (top and end).
 
+![wiki_8](https://user-images.githubusercontent.com/118958719/207837195-d8a82d0a-5379-4777-ba0f-2c630b25164e.png)
+
+
+
 Vehicle Empty Image must be drawn in First line (kokiXXX.0.n)!
 
 If you use only make_koki.exe, only the dat file is made. If you want to edit dat files, please do.
