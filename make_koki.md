@@ -32,6 +32,7 @@ If you want to use in pak128, please change container figures and some parameter
 
 ![wiki_8](https://user-images.githubusercontent.com/118958719/207837195-d8a82d0a-5379-4777-ba0f-2c630b25164e.png)
 
+The red underlined area is what you enter.
 
 
 Vehicle Empty Image must be drawn in First line (kokiXXX.0.n)!
